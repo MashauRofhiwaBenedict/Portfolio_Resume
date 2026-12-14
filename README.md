@@ -1,20 +1,30 @@
 # Rofhiwa Mashau portfolio
 
-Plain HTML, CSS and JavaScript. No build step. Open index.html in a browser, or publish the folder with GitHub Pages.
+Plain HTML, CSS and JavaScript. No build step. Open `index.html` in a browser, or publish the folder with GitHub Pages.
 
-Font: Inter, self-hosted in fonts/ (no internet connection to Google needed).
-
-## Things to replace
-- images/profile.jpg: your photo. Replace the file (same name) to change it.
-- images/project1-5.svg: illustrations for the projects. Swap in real screenshots (change the src in projects.html and index.html) when you have them.
-- documents/Rofhiwa_Mashau_CV.pdf: your CV (keep the file name). The page content on resume.html matches this PDF.
-- Links marked data-placeholder in projects.html: add real href values and delete the data-placeholder attribute.
-
-## Common edits
-- Colours and fonts: css/style.css, section 1 (design tokens).
-- Add a project: copy an <article class="card project-card"> in projects.html and set data-category to web, software, database or ai.
-- Add a skill: copy a <li class="card skill"> in skills.html. Dots with class="on" show the level.
-- Contact page: it lists your email, LinkedIn, GitHub and location (no form, since the site has no server). Edit the cards in contact.html.
+Fonts: Inter and Sora, both self-hosted in `fonts/` (no Google connection needed).
 
 ## Publish on GitHub Pages
-Create a repository (for example rofhiwa-portfolio), upload these files, then Settings > Pages > Deploy from branch > main > /root.
+
+1. Create a repository (for example `rofhiwa-portfolio`).
+2. Upload the files so that `index.html` is in the **root** of the repository, not inside another folder. Unzip first, then upload the files inside the unzipped folder (including `.nojekyll`).
+3. Go to Settings > Pages > Build and deployment > Deploy from a branch > `main` > `/ (root)` > Save.
+4. Wait a minute or two. The site is at `https://USERNAME.github.io/REPOSITORY/`.
+
+If you see this README instead of the site, `index.html` is not in the repository root.
+
+All links use relative paths and lowercase file names, so the site works at a sub-folder address like `/rofhiwa-portfolio/`. If you add files, keep names lowercase and match the capitalisation exactly in your links, because GitHub Pages is case-sensitive.
+
+## Things to replace
+
+- `images/profile.jpg` (dark mode) and `images/profile-light.jpg` (light mode): your photos. Replace the files, keeping the names.
+- `images/project1.svg` to `project5.svg`: project illustrations. Swap in real screenshots by changing the `src` in `projects.html` and `index.html`.
+- `documents/Rofhiwa_Mashau_CV.pdf`: your CV (keep the file name). The page content in `resume.html` matches this PDF.
+- Links marked `data-placeholder` in `projects.html`: add real `href` values and delete the attribute.
+
+## Common edits
+
+- Colours and fonts: `css/style.css`, section 1 (design tokens).
+- Add a project: copy an `<article class="card project-card">` block in `projects.html` and set `data-category` to `web`, `systems`, `database` or `ai`.
+- Add a skill: copy a `<li class="card skill">` in `skills.html`. Dots with `class="on"` show the level.
+- Contact page: email, phone, WhatsApp, LinkedIn, GitHub and location cards are in `contact.html` (no form, since the site has no server).
