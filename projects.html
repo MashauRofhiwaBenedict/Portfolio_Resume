@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | MASHAU ROFHIWA</title>
+  <meta name="description" content="Projects by Rofhiwa Mashau in AI, software development, database systems and web development.">
+  <meta name="theme-color" content="#ffffff">
+  <script>
+    /* Pick the saved theme (or the visitor's system preference) before the page paints, to avoid a flash. */
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (!t) t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preload" href="fonts/sora-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <!-- Header: identical on every page -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Rofhiwa Mashau, home"><img class="brand-logo" src="images/logo.svg" width="34" height="34" alt="">MASHAU ROFHIWA</a>
+      <div class="header-actions">
+        <nav class="site-nav" id="site-nav" aria-label="Main">
+          <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="resume.html">CV</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <button class="icon-btn theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4m11.4-11.4 1.4-1.4"/></svg>
+        </button>
+        <button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="container">
+        <h1>Projects</h1>
+        <p class="lead">Work from my diploma and my own practice. One project has a live demo and one is still in progress.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:1rem" aria-label="Project list">
+      <div class="container">
+        <div class="filter-bar" role="group" aria-label="Filter projects by category">
+          <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All projects</button>
+          <button class="filter-btn" type="button" data-filter="web" aria-pressed="false">Web development</button>
+          <button class="filter-btn" type="button" data-filter="systems" aria-pressed="false">Information systems</button>
+          <button class="filter-btn" type="button" data-filter="database" aria-pressed="false">Database systems</button>
+          <button class="filter-btn" type="button" data-filter="ai" aria-pressed="false">AI / Machine learning</button>
+        </div>
+        <p class="filter-status" id="filter-status" role="status" aria-live="polite"></p>
+        <!-- Order: projects with real links come first. Placeholder-link projects go last. To add a project: copy one <article> below, change its data-category (web, software, database or ai) and its text. -->
+        <div class="project-grid">
+          <article class="card project-card" data-category="ai">
+            <div class="project-media"><img src="images/project1.svg" width="800" height="500" loading="lazy" alt="Illustration of a neural network for Adwise AI Solution"></div>
+            <div class="project-body">
+              <p class="project-meta">Artificial Intelligence / Machine Learning</p>
+              <h3>Adwise AI Solution</h3>
+              <p>An AI solution designed and built in Python, from defining the requirements through to a working result.</p>
+              <ul class="chip-list" aria-label="Technologies used"><li><span class="chip">Python</span></li></ul>
+              
+              <div class="project-actions"><a class="btn btn--primary btn--small" href="https://github.com/MashauRofhiwaBenedict/Adwise_Ai" target="_blank" rel="noopener">View project</a><a class="btn btn--ghost btn--small" href="https://github.com/MashauRofhiwaBenedict/Adwise_Ai" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>GitHub repository</a></div>
+            </div>
+          </article>
+          <article class="card project-card" data-category="web">
+            <div class="project-media"><img src="images/project4.svg" width="800" height="500" loading="lazy" alt="Illustration of the VUT Course Correct tutoring website with a Book a Tutor button"></div>
+            <div class="project-body">
+              <p class="project-meta">Web Development</p>
+              <h3>VUT Course Correct</h3>
+              <p>A tutoring booking website where VUT students find their course and book a tutor online.</p>
+              <p class="project-meta">Group project of 7, Web Development 3.2, 2026.</p>
+              <ul class="chip-list" aria-label="Technologies used"><li><span class="chip">HTML</span></li><li><span class="chip">CSS</span></li><li><span class="chip">PHP</span></li><li><span class="chip">XAMPP</span></li></ul>
+              <div class="project-actions"><a class="btn btn--primary btn--small" href="https://mashaurofhiwabenedict.github.io/VUT_Course_Correct/index.html" target="_blank" rel="noopener">Show Demo</a><a class="btn btn--ghost btn--small" href="https://github.com/MashauRofhiwaBenedict/VUT_Course_Correct" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>GitHub repository</a></div>
+            </div>
+          </article>
+          <article class="card project-card" data-category="database">
+            <div class="project-media"><img src="images/project5.svg" width="800" height="500" loading="lazy" alt="Illustration of a data analysis dashboard with bar and line charts"></div>
+            <div class="project-body">
+              <p class="project-meta">Database Systems <span class="chip chip--status">In progress</span></p>
+              <h3>End-to-End Data Analysis Project</h3>
+              <p>An end-to-end data analysis project that shows my technical skills and my business requirements skills. I am still working on it, so the repository will keep changing.</p>
+              <ul class="chip-list" aria-label="Technologies used"><li><span class="chip">Data analysis</span></li></ul>
+              <div class="project-actions"><a class="btn btn--primary btn--small" href="https://github.com/MashauRofhiwaBenedict/End_to_End_Data_Analysis_Project/tree/main" target="_blank" rel="noopener">View project</a><a class="btn btn--ghost btn--small" href="https://github.com/MashauRofhiwaBenedict/End_to_End_Data_Analysis_Project/tree/main" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>GitHub repository</a></div>
+            </div>
+          </article>
+          <article class="card project-card" data-category="systems">
+            <div class="project-media"><img src="images/project2.svg" width="800" height="500" loading="lazy" alt="Illustration of a system flow diagram for Systems Design and Implementation"></div>
+            <div class="project-body">
+              <p class="project-meta">Information Systems</p>
+              <h3>Systems Design and Implementation</h3>
+              <p>Small IT systems designed with use-case modelling, data flow diagrams, input and output screens and user interface prototypes, then built, tested and implemented.</p>
+              <ul class="chip-list" aria-label="Technologies used"><li><span class="chip">Systems analysis</span></li><li><span class="chip">UI prototyping</span></li><li><span class="chip">Testing</span></li></ul>
+              <p class="project-meta">VUT coursework, 2024 to 2025.</p>
+            </div>
+          </article>
+          <article class="card project-card" data-category="database">
+            <div class="project-media"><img src="images/project3.svg" width="800" height="500" loading="lazy" alt="Illustration of linked database tables for Database Development"></div>
+            <div class="project-body">
+              <p class="project-meta">Database Systems</p>
+              <h3>Database Development</h3>
+              <p>Relational databases designed from scratch, with SQL and PL/SQL written to query and process data while applying data integrity rules.</p>
+              <ul class="chip-list" aria-label="Technologies used"><li><span class="chip">SQL</span></li><li><span class="chip">PL/SQL</span></li><li><span class="chip">Relational design</span></li></ul>
+              <p class="project-meta">VUT coursework, 2024 to 2025.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer: identical on every page -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html"><img class="brand-logo" src="images/logo.svg" width="34" height="34" alt="">MASHAU ROFHIWA</a>
+          <p class="muted" style="margin-top:1rem;max-width:34ch">Information Technology student building practical software and data solutions.</p>
+        </div>
+        <div>
+          <h2>Pages</h2>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="resume.html">CV</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Find me</h2>
+          <ul>
+            <li><a href="https://github.com/MashauRofhiwaBenedict" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/mashau-rofhiwa-benedict-386b4a212" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="mailto:mashaurofhiwabenedict@gmail.com">mashaurofhiwabenedict@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="year">2026</span> Mashau Rofhiwa</span>
+        <span>Built with HTML, CSS and JavaScript</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
